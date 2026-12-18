@@ -2,7 +2,7 @@
 -  I’m interested in roblox,dnb,vocaloid
 -  I’m currently learning nothing
 -  I’m looking to collaborate on nothing
--  How to reach me @tornadodakirbyfan on roblox
+-  How to reach me @tornado_bfb on discord and roblox
 -  Pronouns: she/they
 -  Fun fact: i ate my kids for lunch
 
